@@ -1,12 +1,12 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:todo_flutter/src/base/base_state.dart';
+import 'package:todo_flutter/src/base/base_stateful_widget.dart';
+import 'package:todo_flutter/todo_lib.dart';
+
 /// createTime: 2021/9/17 on 21:12
 /// desc:
 ///
 /// @author azhon
-
-import 'package:flutter/material.dart';
-import 'package:todo_flutter/src/base/base_state.dart';
-import 'package:todo_flutter/src/base/base_stateful_widget.dart';
-import 'package:todo_flutter/todo_lib.dart';
 
 ///点击事件拦截，返回false则中断点击
 typedef ClickHandler = Future<bool> Function();

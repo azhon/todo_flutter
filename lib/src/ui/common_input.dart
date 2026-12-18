@@ -1,13 +1,13 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:flutter/services.dart';
+import 'package:todo_flutter/todo_lib.dart';
+import 'package:todo_flutter/src/base/base_stateless_widget.dart';
+
 /// createTime: 2021/9/27 on 15:33
 /// desc:
 ///
 /// @author azhon
-
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:todo_flutter/todo_lib.dart';
-import 'package:todo_flutter/src/base/base_stateless_widget.dart';
 
 class CommonInput extends BaseStatelessWidget {
   final EdgeInsetsGeometry? padding;

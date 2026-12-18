@@ -1,8 +1,9 @@
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 /// createTime: 2021/9/17 on 18:53
 /// desc:
 ///
 /// @author azhon
-import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 mixin UIAdapter {
   /// 屏幕 宽

@@ -1,15 +1,15 @@
-/// createTime: 2021/9/22 on 17:26
-/// desc:
-///
-/// @author azhon
-
 import 'dart:typed_data';
 import 'package:extended_image/extended_image.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:todo_flutter/generated/assets/todo_flutter_assets.dart';
 import 'package:todo_flutter/src/base/base_stateless_widget.dart';
 import 'package:todo_flutter/src/ui/widget/circular_progress_widget.dart';
 import 'package:extended_image_library/extended_image_library.dart';
+
+/// createTime: 2021/9/22 on 17:26
+/// desc:
+///
+/// @author azhon
 
 typedef BuildStateWidget = Widget Function(
   LoadState state,

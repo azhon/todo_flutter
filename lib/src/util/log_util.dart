@@ -1,10 +1,9 @@
+import 'package:logger/logger.dart';
+
 /// createTime: 2021/10/18 on 17:25
 /// desc:
 ///
 /// @author azhon
-
-import 'package:logger/logger.dart';
-
 class LogUtil {
   static Logger _logger = Logger(printer: PrettyPrinter(printEmojis: false));
 

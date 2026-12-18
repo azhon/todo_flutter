@@ -21,7 +21,7 @@ class ListBloc<T> extends BaseBloc<ListEvent<T>, ListState<T>> {
     this.pageSize = 15,
     this.startPageNum = 1,
   }) : super(InitialState(<T>[], null)) {
-    this.pageNum = startPageNum;
+    pageNum = startPageNum;
   }
 
   void init() {

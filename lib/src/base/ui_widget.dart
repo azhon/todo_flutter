@@ -1,9 +1,10 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:todo_flutter/src/base/ui_adapter.dart';
+
 /// createTime: 2021/9/17 on 21:43
 /// desc:
 ///
 /// @author azhon
-import 'package:flutter/material.dart';
-import 'package:todo_flutter/src/base/ui_adapter.dart';
 
 mixin UIWidget implements UIAdapter {
   EdgeInsets all(double value) {

@@ -1,11 +1,11 @@
+import 'package:fluro/fluro.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:todo_flutter/src/ui/common_text.dart';
+
 /// createTime: 2021/9/17 on 17:57
 /// desc:
 ///
 /// @author azhon
-
-import 'package:fluro/fluro.dart';
-import 'package:flutter/material.dart';
-import 'package:todo_flutter/src/ui/common_text.dart';
 
 typedef RouteHandler = Widget Function(Map<String, dynamic> map);
 

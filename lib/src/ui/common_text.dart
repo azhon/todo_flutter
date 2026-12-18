@@ -1,12 +1,11 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:todo_flutter/src/base/base_stateless_widget.dart';
+import 'package:todo_flutter/todo_lib.dart';
+
 /// createTime: 2021/9/17 on 17:48
 /// desc:
 ///
 /// @author azhon
-
-import 'package:flutter/material.dart';
-import 'package:todo_flutter/src/base/base_stateless_widget.dart';
-import 'package:todo_flutter/todo_lib.dart';
-
 class CommonText extends BaseStatelessWidget {
   final String text;
   final double? fontSize;

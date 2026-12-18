@@ -10,3 +10,15 @@ abstract class ListState<T> {
 class InitialState<T> extends ListState<T> {
   InitialState(List<T> data, BaseEntity? entity) : super(data, entity);
 }
+
+class RefreshState<T> extends ListState<T> {
+  RefreshState(List<T> data, BaseEntity? entity) : super(data, entity);
+}
+
+class LoadMoreState<T> extends ListState<T> {
+  LoadMoreState(List<T> data, BaseEntity? entity) : super(data, entity);
+}
+
+class UpdateState<T> extends ListState<T> {
+  UpdateState(List<T> data, BaseEntity? entity) : super(data, entity);
+}

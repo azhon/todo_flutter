@@ -1,12 +1,13 @@
 // ignore_for_file: avoid_returning_this
+
+import 'package:material_ui/material_ui.dart';
+import 'package:todo_flutter/src/service/route/router_util.dart';
+import 'package:todo_flutter/src/service/route/routes.dart';
+
 /// createTime: 2022/6/27 on 21:04
 /// desc:
 ///
 /// @author azhon
-
-import 'package:flutter/material.dart';
-import 'package:todo_flutter/src/service/route/router_util.dart';
-import 'package:todo_flutter/src/service/route/routes.dart';
 
 class Bundle {
   final String route;

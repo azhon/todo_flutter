@@ -1,8 +1,3 @@
-/// createTime: 2021/10/15 on 10:56
-/// desc:
-///
-/// @author azhon
-
 import 'dart:convert';
 
 import 'package:dio/dio.dart';
@@ -11,6 +6,11 @@ import 'package:todo_flutter/src/net/base_net_engine.dart';
 import 'package:todo_flutter/src/net/base_net_provider.dart';
 import 'package:todo_flutter/src/net/entity/base_entity.dart';
 import 'package:todo_flutter/src/util/log_util.dart';
+
+/// createTime: 2021/10/15 on 10:56
+/// desc:
+///
+/// @author azhon
 
 enum RequestMethod {
   get,

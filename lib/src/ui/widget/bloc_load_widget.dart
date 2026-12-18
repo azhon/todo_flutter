@@ -1,9 +1,4 @@
-/// createTime: 2021/10/21 on 15:37
-/// desc:
-///
-/// @author azhon
-
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:todo_flutter/src/base/base_stateless_widget.dart';
 import 'package:todo_flutter/src/bloc/load/load_bloc.dart';
@@ -12,6 +7,10 @@ import 'package:todo_flutter/src/service/error/domain_exception.dart';
 import 'package:todo_flutter/src/ui/common_error_widget.dart';
 import 'package:todo_flutter/src/ui/widget/circular_progress_widget.dart';
 
+/// createTime: 2021/10/21 on 15:37
+/// desc:
+///
+/// @author azhon
 typedef ErrorWidgetBuilder = Widget? Function(
   BuildContext context,
   DomainException exception,
