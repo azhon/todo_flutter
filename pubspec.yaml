@@ -26,7 +26,7 @@ dependencies:
   #  日志
   logger: ^2.4.0
   #  刷新
-  pull_to_refresh: ^2.0.0
+  easy_refresh: ^4.0.0
   # 本地存储
   shared_preferences: ^2.2.3
   #  toast
@@ -36,7 +36,7 @@ dependencies:
   #  模块通信
   module_bridge: ^1.0.5
   #  网络抓包
-  network_capture: ^1.3.0
+  network_capture: ^1.3.1
   # 精度计算
   decimal: ^2.3.3
 dev_dependencies:

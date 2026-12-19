@@ -72,5 +72,5 @@ export 'package:decimal/decimal.dart';
 export 'package:flutter_bloc/flutter_bloc.dart';
 export 'package:fluttertoast/fluttertoast.dart';
 export 'package:module_bridge/module_bridge.dart';
-export 'package:pull_to_refresh/pull_to_refresh.dart';
+export 'package:easy_refresh/easy_refresh.dart';
 export 'package:network_capture/network_capture.dart';

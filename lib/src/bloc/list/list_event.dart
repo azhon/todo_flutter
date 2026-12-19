@@ -1,3 +1,4 @@
+import 'package:easy_refresh/easy_refresh.dart';
 import 'package:todo_flutter/src/base/bloc/base_event.dart';
 import 'package:todo_flutter/src/bloc/list/list_bloc.dart';
 import 'package:todo_flutter/src/bloc/list/list_state.dart';
@@ -18,9 +19,9 @@ class InitEvent<T> extends ListEvent<T> {
     final list = bean.data ?? <T>[];
     bloc.loadDone();
     if (bean.curPage == bean.totalPage) {
-      bloc.controller.loadNoData();
+      bloc.controller.finishLoad(IndicatorResult.noMore);
     } else {
-      bloc.controller.resetNoData();
+      bloc.controller.resetFooter();
     }
     return InitialState(list, bean);
   }
@@ -35,11 +36,11 @@ class RefreshEvent<T> extends ListEvent<T> {
       return RefreshState<T>(<T>[], bean);
     }
     final list = bean.data ?? <T>[];
-    bloc.controller.refreshCompleted();
+    bloc.controller.finishRefresh();
     if (bean.curPage == bean.totalPage) {
-      bloc.controller.loadNoData();
+      bloc.controller.finishLoad(IndicatorResult.noMore);
     } else {
-      bloc.controller.resetNoData();
+      bloc.controller.resetFooter();
     }
     return RefreshState(list, bean);
   }
@@ -50,16 +51,16 @@ class LoadMoreEvent<T> extends ListEvent<T> {
   Future<ListState<T>> on(ListBloc<T> bloc, ListState<T> currentState) async {
     final bean = await bloc.request.request();
     if (bean.code == BaseEntity.defaultCode) {
-      bloc.controller.loadFailed();
+      bloc.controller.finishLoad(IndicatorResult.fail);
       bloc.loadMoreError();
       return currentState;
     }
     final list = bean.data ?? <T>[];
     currentState.data.addAll(list);
     if (bean.curPage == bean.totalPage) {
-      bloc.controller.loadNoData();
+      bloc.controller.finishLoad(IndicatorResult.noMore);
     } else {
-      bloc.controller.loadComplete();
+      bloc.controller.finishLoad();
     }
     return LoadMoreState(currentState.data, bean);
   }

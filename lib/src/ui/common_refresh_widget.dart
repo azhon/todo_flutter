@@ -6,7 +6,7 @@ import 'package:todo_flutter/src/net/entity/base_entity.dart';
 import 'package:todo_flutter/src/ui/common_empty_widget.dart';
 import 'package:todo_flutter/src/ui/widget/bloc_load_widget.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:pull_to_refresh/pull_to_refresh.dart';
+import 'package:easy_refresh/easy_refresh.dart';
 
 typedef RefreshChild<T> = Widget Function(BuildContext context, List<T> list);
 
@@ -59,14 +59,13 @@ class _CommonRefreshWidgetState<T> extends BaseState<CommonRefreshWidget<T>>
           loadBloc: widget.bloc.loadBloc,
           reload: () => widget.bloc.init(),
           errorBuilder: widget.errorBuilder,
-          child: SmartRefresher(
-            onRefresh: () => widget.bloc.refresh(),
-            onLoading: () => widget.bloc.loadMore(),
+          child: EasyRefresh(
             controller: widget.bloc.controller,
-            enablePullDown: widget.enablePullDown,
-            enablePullUp: widget.enablePullUp,
-            physics: const ClampingScrollPhysics(),
-            header: const MaterialClassicHeader(),
+            header: const MaterialHeader(),
+            footer: const ClassicFooter(showMessage: false),
+            onRefresh:
+                widget.enablePullDown ? () => widget.bloc.refresh() : null,
+            onLoad: widget.enablePullUp ? () => widget.bloc.loadMore() : null,
             child: state.data.isEmpty
                 ? _emptyView()
                 : widget.child.call(context, state.data),
