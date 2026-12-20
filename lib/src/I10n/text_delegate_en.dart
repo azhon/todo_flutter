@@ -27,4 +27,28 @@ class TextDelegateEn extends TextDelegate {
 
   @override
   String get placeholder => 'Please input content';
+
+  @override
+  String get easyDragText => 'Pull up Load more';
+
+  @override
+  String get easyArmedText => 'Release ready';
+
+  @override
+  String get easyReadyText => 'Loading...';
+
+  @override
+  String get easyProcessingText => 'Loading..';
+
+  @override
+  String get easyProcessedText => 'Succeeded';
+
+  @override
+  String get easyNoMoreText => 'No more data';
+
+  @override
+  String get easyFailedText => 'Load Failed';
+
+  @override
+  String get easyMessageText => 'Last updated at %T';
 }

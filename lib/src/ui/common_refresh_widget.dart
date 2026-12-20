@@ -7,6 +7,7 @@ import 'package:todo_flutter/src/ui/common_empty_widget.dart';
 import 'package:todo_flutter/src/ui/widget/bloc_load_widget.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:easy_refresh/easy_refresh.dart';
+import 'package:todo_flutter/todo_lib.dart';
 
 typedef RefreshChild<T> = Widget Function(BuildContext context, List<T> list);
 
@@ -62,7 +63,20 @@ class _CommonRefreshWidgetState<T> extends BaseState<CommonRefreshWidget<T>>
           child: EasyRefresh(
             controller: widget.bloc.controller,
             header: const MaterialHeader(),
-            footer: const ClassicFooter(showMessage: false),
+            footer: ClassicFooter(
+              showMessage: false,
+
+              /// 关闭自动加载
+              infiniteOffset: null,
+              dragText: TodoLib.delegate(context).easyDragText,
+              armedText: TodoLib.delegate(context).easyArmedText,
+              readyText: TodoLib.delegate(context).easyReadyText,
+              processingText: TodoLib.delegate(context).easyProcessingText,
+              processedText: TodoLib.delegate(context).easyProcessedText,
+              noMoreText: TodoLib.delegate(context).easyNoMoreText,
+              failedText: TodoLib.delegate(context).easyFailedText,
+              messageText: TodoLib.delegate(context).easyMessageText,
+            ),
             onRefresh:
                 widget.enablePullDown ? () => widget.bloc.refresh() : null,
             onLoad: widget.enablePullUp ? () => widget.bloc.loadMore() : null,
