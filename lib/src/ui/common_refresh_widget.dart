@@ -62,7 +62,9 @@ class _CommonRefreshWidgetState<T> extends BaseState<CommonRefreshWidget<T>>
           errorBuilder: widget.errorBuilder,
           child: EasyRefresh(
             controller: widget.bloc.controller,
-            header: const MaterialHeader(),
+            header: MaterialHeader(
+              color: Theme.of(context).primaryColor,
+            ),
             footer: ClassicFooter(
               showMessage: false,
 
